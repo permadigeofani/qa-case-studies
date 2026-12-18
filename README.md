@@ -11,6 +11,7 @@ Both use an invented online shop. The rules, test data, test cases and defects a
 
 For test automation code, see:
 
+- [Product onboarding API tests](https://github.com/permadigeofani/product-onboarding-api-tests), which automates the rules from both case studies
 - [Hadir web automation](https://github.com/permadigeofani/hadir-web-automation) (team project)
 - [SwagLabs web automation](https://github.com/permadigeofani/AutomationTest-SwagLabs-W04-PermadiGeofani)
 - [SwagLabs Android automation](https://github.com/permadigeofani/Appium-Android-SwagLabs-Test)
