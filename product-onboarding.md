@@ -1,6 +1,6 @@
 # A product from draft to app
 
-A new product is drafted, submitted, approved and then shown in customer apps. Data can get lost or changed at every handover, so I test the whole journey and not only the form.
+A new mobile data package is drafted, submitted, approved and then shown in customer apps. Data can get lost or changed at every handover, so I test the whole journey and not only the form.
 
 ## Status rules
 
@@ -21,7 +21,7 @@ Nine actions need a positive test. The other 15 need proof that they are blocked
 | Submit | The request differs from the form | Each field against the API request and response |
 | Approve or reject | The status is wrong, or a rejected request is stuck | Approve one. Reject another, fix it and submit it again |
 | Revise | A small change overwrites other values | Change one field and confirm the rest stay the same |
-| Show in the app | Customers see an old name or price | Name, price and dates against the approved request |
+| Show in the app | Customers see an old price or quota | Price, quota, validity and dates against the approved request, in every sales channel |
 
 ## Sample test cases
 
@@ -37,17 +37,19 @@ Nine actions need a positive test. The other 15 need proof that they are blocked
 | ON-08 | Revise only the price of a published product | Positive | The new price is shown after approval, other fields stay the same |
 | ON-09 | Set the end date before the start date | Negative | The date range is refused |
 | ON-10 | Delete a published product | Negative | Delete is not available, and the API refuses it |
+| ON-11 | Submit a package with a quota of 0 GB | Negative | Submit is refused and the quota field is marked |
+| ON-12 | Remove the website from the sales channels | Positive | After approval the app still sells the package and the website does not |
 
 ## Sample defect report
 
-**Title:** Revising the price clears the product description
+**Title:** Revising the price clears the package description
 
 **Steps**
 
-1. Open a published product that has a description.
+1. Open a published data package that has a description.
 2. Revise only the price from 50,000 to 45,000.
 3. Submit the revision and approve it.
-4. Open the product in the app.
+4. Open the package in the app.
 
 **Expected:** Only the price changes.
 

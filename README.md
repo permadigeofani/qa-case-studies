@@ -7,7 +7,7 @@ How I plan and document testing for two common features: a product approval work
 | [A product from draft to app](product-onboarding.md) | Status rules, end-to-end checks, coverage planning |
 | [One file, many products](bulk-upload.md) | Risk analysis, negative testing, manual or automated choices |
 
-Both use an invented online shop. The rules, test data, test cases and defects are samples and do not describe a client system.
+Both use mobile data packages from an invented operator. The rules, test data, test cases and defects are samples and do not describe a client system.
 
 For test automation code, see:
 
